@@ -1,0 +1,17 @@
+WEBVTT
+
+00:00.000 --> 00:08.000
+DuoSense: contactless sensing and spatial context.
+Historical prototype photograph; an earlier assembly.
+
+00:08.000 --> 00:16.000
+LiDAR scanning, background differences and geometric posture estimation.
+Historical photograph with explanation, not live scanning footage.
+
+00:16.000 --> 00:24.000
+Recorded radar screenshot, not live: heart-rate and breathing-rate estimates.
+Measurement accuracy has not been validated.
+
+00:24.000 --> 00:32.000
+Illustrated workflow under validation: scan, select a candidate,
+aim, observe with radar and resume scanning.
